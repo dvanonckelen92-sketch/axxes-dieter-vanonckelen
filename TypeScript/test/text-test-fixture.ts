@@ -20,7 +20,7 @@ const items: Item[] = [
 
 const app: GildedTros = new GildedTros(items);
 
-let days = 4;
+let days = 20;
 const args = process.argv.slice(2);
 if (args.length > 0) {
     days = +args[0] + 1;
